@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(rm -rf node_modules/.cache)",
+      "Bash(npm install:*)",
+      "Bash(ls \"c:/Users/Joseph/Desktop/Projects/portfolio/node_modules/next/dist/lib/worker\"*)"
+    ]
+  }
+}
